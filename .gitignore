@@ -1,0 +1,9 @@
+# 运行产物（密钥、密文、链数据、模型）
+runtime/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+env/
